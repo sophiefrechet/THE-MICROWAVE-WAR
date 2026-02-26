@@ -1,0 +1,13 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  transform-origin:top left;
+  transform:scale(0.5);
+}
+canvas {
+  display: block;
+  
+}
